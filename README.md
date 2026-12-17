@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Jacob 👋
 
-<!--
-**DropitupQwerty/DropitupQwerty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack software engineer building web applications from the interface to the database and deployment.
 
-Here are some ideas to get you started:
+## Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** TypeScript, JavaScript, Java, PHP
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Backend:** Node.js, Spring Boot, .NET, Laravel
+- **Data and services:** MySQL, MSSQL, Firebase
+
+## Selected work
+
+- **Reskyut:** a pet adoption platform connecting people with nearby shelters. Built with React and Firebase, with role-based access for customers, NGOs and admins.
+- **Arxenius:** a review training system for the NCLEX nursing exams. Built with .NET and React with TypeScript.
+- **Santos Maternity Clinic:** an appointment and scheduling system, with admin and patient-facing pages and a Node.js/Express backend.
+
+## Contact
+
+[Portfolio](https://jacoballenvalderama.vercel.app)
